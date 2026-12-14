@@ -12,6 +12,4 @@ The paper discusses the proposed multimodal framework, including:
 - Weighted scoring and classification
 - Generative AI-based content rewriting
 
-📥 **[View / Download Research Paper (PDF)](docs/Research_Paper.pdf)**
-
 The research paper presents the proposed methodology and experimental findings. The current GitHub implementation demonstrates the single-video analysis and rewriting pipeline; the experimental results reported in the paper have not been independently reproduced by this implementation.
